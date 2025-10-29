@@ -5,12 +5,12 @@ import About from './components/About'
 import Alert from './components/Alert'
 
 
-import {
-  BrowserRouter as Router,
+// import {
+//   BrowserRouter as Router,
 
- Routes,
-  Route
-}from "react-router-dom";
+//  Routes,
+//   Route
+// }from "react-router-dom";
 
 
 
@@ -42,20 +42,22 @@ function App() {
   }
   return (
       <div>
-    <Router>
+    {/* <Router> */}
    <Navbar title="textApp" mode={mode} toggleMode={toggleMode}/>
    <Alert alert={alert}/>
    <div className='container my-3'>
-<Routes>
-      <Route path ="/about"element={ <About/>}/>
+{/* <Routes> */}
+      {/* <Route path ="/about"element={ <About/>} */}
         
-      
-      <Route path='/' element={<Textforms showAlert={showAlert} heading ="Enter the text to analyse below" mode= {mode}/>}/>
+      <About/>
+       {/* <Route path='/' element={<Textforms showAlert={showAlert} heading ="Enter the text to analyse below" mode= {mode}/> */}
+      <Textforms showAlert={showAlert} heading ="Enter the text to analyse below" mode= {mode}/>
+
  
 
-</Routes>
+{/* </Routes> */}
    </div>
-  </Router>
+  {/* </Router> */}
   </div>
 
    
